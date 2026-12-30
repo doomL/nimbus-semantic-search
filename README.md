@@ -13,6 +13,8 @@
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
+<img src="docs/demo.gif" alt="Searching a photo library for “sunset on the beach” and “cat sleeping on the couch” in Nimbus" width="860" />
+
 </div>
 
 ---
